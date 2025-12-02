@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Modo Concentración</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f4f4f4;
+        margin: 0;
+        padding: 20px;
+        text-align: center;
+    }
+    .card {
+        background: white;
+        padding: 25px;
+        border-radius: 15px;
+        max-width: 400px;
+        margin: auto;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    #focusMode {
+        display: none;
+        margin-top: 20px;
+        padding: 20px;
+        background: #d4ffe7;
+        border-radius: 15px;
+        font-weight: bold;
+        font-size: 18px;
+    }
+    button {
+        background: #1e88e5;
+        color: white;
+        padding: 12px 20px;
+        border: none;
+        border-radius: 10px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+    button:hover {
+        background: #1565c0;
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h2>Activa tu Modo Concentración</h2>
+    <p>Al activar el modo, tu celular debería quedar boca abajo o lejos de ti. Esta herramienta te ayudará a enfocarte.</p>
+    <button onclick="activar()">Activar</button>
+
+    <div id="focusMode">
+        🔕 **Modo concentración activado**  
+        <br><br>
+        Respira profundo.  
+        Enfócate en tu tarea por 25 minutos.  
+        Tu celular está “en pausa”.
+    </div>
+</div>
+
+<script>
+    function activar() {
+        document.getElementById("focusMode").style.display = "block";
+    }
+</script>
+
+</body>
+</html>
